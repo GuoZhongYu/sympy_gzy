@@ -91,8 +91,10 @@ def AlternatingGroup(n):
 
     """
     # small cases are special
-    if n in (1, 2):
+    if n == 1:
         return PermutationGroup([Permutation([0])])
+    if n == 2:
+        return PermutationGroup([Permutation([0,1])])
 
     a = list(range(n))
     a[0], a[1], a[2] = a[1], a[2], a[0]
